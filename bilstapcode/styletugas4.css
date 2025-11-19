@@ -1,0 +1,124 @@
+#wrap{
+    width: 1280px;
+}
+#header{
+    height: 60px;
+    width: 1280px;
+    background-color: rgb(70, 119, 20);
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+#header ul{
+    float: left;
+    margin-left: 300px;
+    
+    
+}
+#header li{
+    float: left;
+    list-style: none;
+    padding-left: 15px;
+}
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+a:hover{
+    color: bisque;
+}
+#gbheader{
+    width: 1280px;
+    height: 400px;
+    background-image: url('bilsphoto/foto3.jpeg');
+}
+#text1{
+    color: rgb(255, 241, 50);
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    padding: 200px 0px 0px 0px;
+    float: left;
+    margin-left: 30px;
+}
+#text2{
+    font-size: 40px;
+    width: 300px;
+    color: aliceblue;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin-left: 30px;
+    clear: both;
+    float: left;
+    line-height: 1;
+    padding-bottom: 10px;
+}
+#text3{
+    font-size: 15px;
+    color: aliceblue;
+    font-family: Arial, sans-serif;
+    margin-left: 30px;
+    float: left;
+    clear: both;
+    line-height: 2;
+}
+#box{
+ float: left;
+  clear: both;
+  margin-left: 30px;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  background-color: rgb(7, 122, 46);
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 15px;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+.sub1{
+    width: 150px;
+    height: 220px;
+    background-color: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
+    color: #838282;
+    float: left;
+    margin-left: 40px;
+    padding-top: 40px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+#sub4{
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+  color: #838282;
+  font-weight: bold;
+  float: left;
+  padding: 50px;
+  border-radius: 10px;
+  max-width: 300px
+}
+#textsub{
+    color: #6bbf4e;
+  font-weight: bold;
+  font-size: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 5px;
+}
+#textsub2{
+    font-size: 25px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 15px;
+}
+#boxquota{
+    display: inline-block;
+  background-color: #6bbf4e;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 15px;
+  text-transform: uppercase;
+  text-align: center;
